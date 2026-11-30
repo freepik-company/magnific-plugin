@@ -71,6 +71,8 @@ Size limits: images 25 MB, audio 50 MB, video 200 MB.
 
 ## 5. Put work where the team will find it
 
+- Magnific works in the organization (a team, or the user's personal account) chosen when the user connected it; you cannot switch it from the conversation.
+  A project of another organization is refused with a message that says so: do not retry, and tell the user to pick a project of this organization, or to disconnect and reconnect Magnific choosing the other one.
 - When the user names a client, show or project, find it with `folders_list` (`onlyProjects: true`) or create it with `folders_create`, and say which one you used.
 - When they name none, use an existing project only on evidence (the character's or product's earlier work lives there, or the message points to it), and present it as your inference; with no evidence, keep the Personal project and say so.
   Create a project only when the user names one that does not exist; an unrequested project is clutter the team has to clean up.
