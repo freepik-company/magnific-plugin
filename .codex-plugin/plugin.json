@@ -36,7 +36,7 @@
     "supportURL": "https://www.magnific.com/ai/support",
     "termsOfServiceURL": "https://www.magnific.com/legal/terms-of-use",
     "websiteURL": "https://www.magnific.com/app",
-    "logo": "./assets/magnific-icon.png",
+    "logo": "./assets/magnific-icon.webp",
     "composerIcon": "./assets/magnific-icon.png"
   }
 }
