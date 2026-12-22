@@ -59,7 +59,7 @@ It sends the request to the skill that fits, or straight to a tool for a single 
 | `.cursor-plugin/plugin.json` | Listing metadata for Cursor, also read by Grok Bot |
 | `.grok-plugin/plugin.json` | Listing metadata for Grok Build |
 | `.claude-plugin/` | Claude Code manifest and marketplace |
-| `.codex-plugin/plugin.json` | Codex manifest |
+| `.codex-plugin/plugin.json` | Codex manifest. Uses `assets/magnific-icon.webp` for the animated directory logo and the static PNG for the composer |
 | `gemini-extension.json`, `GEMINI.md` | Gemini CLI extension and its context file |
 | `plugin.json` | Agent Plugins 1.0.0 manifest |
 | `assets/magnific-icon.png` | The plugin icon |
